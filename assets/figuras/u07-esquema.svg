@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 320" width="760" height="320">
+  <rect width="760" height="320" rx="12" fill="#faf8f5" stroke="#e4d9cd" stroke-width="1.5"/>
+  <rect x="20" y="16" width="112" height="24" rx="12" fill="#963f2c"/>
+  <text x="76" y="32" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">/storyboard</text>
+  <text x="144" y="33" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#252b30">U07 · Flujo multimodal seguro con imagen y modo voz</text>
+  <rect x="22" y="58" width="170" height="240" rx="10" fill="#ffffff" stroke="#793121" stroke-width="1.8"/>
+  <rect x="22" y="58" width="170" height="32" rx="10" fill="#793121"/>
+  <rect x="22" y="78" width="170" height="12" fill="#793121"/>
+  <text x="107" y="79" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#ffffff" text-anchor="middle">ESCENA 1</text>
+  <rect x="36" y="104" width="142" height="72" rx="8" fill="#f7eee9" stroke="#e4d9cd" stroke-width="1.2"/>
+  <circle cx="107" cy="140" r="22" fill="#285e65"/>
+  <text x="107" y="145" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">01</text>
+  <text x="107" y="202" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#252b30" text-anchor="middle">Preparar recurso</text>
+  <text x="107" y="226" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#252b30" text-anchor="middle">Recortar pestañas</text>
+  <text x="107" y="248" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.8" fill="#53605f" text-anchor="middle">y datos privados</text>
+  <rect x="204" y="58" width="170" height="240" rx="10" fill="#ffffff" stroke="#793121" stroke-width="1.8"/>
+  <rect x="204" y="58" width="170" height="32" rx="10" fill="#793121"/>
+  <rect x="204" y="78" width="170" height="12" fill="#793121"/>
+  <text x="289" y="79" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#ffffff" text-anchor="middle">ESCENA 2</text>
+  <rect x="218" y="104" width="142" height="72" rx="8" fill="#f7eee9" stroke="#e4d9cd" stroke-width="1.2"/>
+  <circle cx="289" cy="140" r="22" fill="#285e65"/>
+  <text x="289" y="145" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">02</text>
+  <text x="289" y="202" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#252b30" text-anchor="middle">Orden precisa</text>
+  <text x="289" y="226" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#252b30" text-anchor="middle">Tabla o dictado</text>
+  <text x="289" y="248" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.8" fill="#53605f" text-anchor="middle">en bloques fijos</text>
+  <rect x="386" y="58" width="170" height="240" rx="10" fill="#ffffff" stroke="#793121" stroke-width="1.8"/>
+  <rect x="386" y="58" width="170" height="32" rx="10" fill="#793121"/>
+  <rect x="386" y="78" width="170" height="12" fill="#793121"/>
+  <text x="471" y="79" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#ffffff" text-anchor="middle">ESCENA 3</text>
+  <rect x="400" y="104" width="142" height="72" rx="8" fill="#f7eee9" stroke="#e4d9cd" stroke-width="1.2"/>
+  <circle cx="471" cy="140" r="22" fill="#285e65"/>
+  <text x="471" y="145" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">03</text>
+  <text x="471" y="202" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#252b30" text-anchor="middle">Auditar fallos</text>
+  <text x="471" y="226" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#252b30" text-anchor="middle">Revisar cifras</text>
+  <text x="471" y="248" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.8" fill="#53605f" text-anchor="middle">y texto pequeño</text>
+  <rect x="568" y="58" width="170" height="240" rx="10" fill="#ffffff" stroke="#2d6a4f" stroke-width="1.8"/>
+  <rect x="568" y="58" width="170" height="32" rx="10" fill="#2d6a4f"/>
+  <rect x="568" y="78" width="170" height="12" fill="#2d6a4f"/>
+  <text x="653" y="79" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#ffffff" text-anchor="middle">ESCENA 4</text>
+  <rect x="582" y="104" width="142" height="72" rx="8" fill="#f7eee9" stroke="#e4d9cd" stroke-width="1.2"/>
+  <circle cx="653" cy="140" r="22" fill="#285e65"/>
+  <text x="653" y="145" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">04</text>
+  <text x="653" y="202" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#252b30" text-anchor="middle">Cierre accesible</text>
+  <text x="653" y="226" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#252b30" text-anchor="middle">Alt-text objetivo</text>
+  <text x="653" y="248" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.8" fill="#53605f" text-anchor="middle">y pie ilustrativo</text>
+</svg>

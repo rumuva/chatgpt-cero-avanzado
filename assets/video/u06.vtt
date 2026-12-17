@@ -1,0 +1,117 @@
+WEBVTT
+
+1
+00:00:00.450 --> 00:00:03.082
+Bienvenido o bienvenida a la Unidad 6:
+
+2
+00:00:03.082 --> 00:00:08.068
+Análisis de datos y hojas de cálculo
+con apoyo de ChatGPT y verificación
+
+3
+00:00:08.068 --> 00:00:08.484
+local.
+
+4
+00:00:08.934 --> 00:00:12.107
+Cuando una hoja de cálculo
+tiene celdas combinadas,
+
+5
+00:00:12.107 --> 00:00:15.218
+comas mezcladas con puntos
+o cabeceras duplicadas,
+
+6
+00:00:15.218 --> 00:00:18.826
+cualquier análisis automático
+falla desde la primera fila.
+
+7
+00:00:19.276 --> 00:00:23.991
+En esta unidad separas claramente
+el papel de cada herramienta.
+
+8
+00:00:23.991 --> 00:00:28.751
+Antes de subir un CSV o Excel de
+muestra, unificas encabezados,
+
+9
+00:00:28.751 --> 00:00:31.924
+homogeneízas fechas y
+anonimizas clientes.
+
+10
+00:00:31.924 --> 00:00:37.439
+Después puedes pedir a ChatGPT que
+localice posibles duplicados o valores
+
+11
+00:00:37.439 --> 00:00:43.257
+atípicos, o que escriba fórmulas exactas
+indicando expresamente si usas Excel
+
+12
+00:00:43.257 --> 00:00:47.790
+en español o LibreOffice Calc
+con separador de punto y coma.
+
+13
+00:00:48.240 --> 00:00:52.927
+En la demostración acompañamos a David
+en la empresa ficticia Distribuciones
+
+14
+00:00:52.927 --> 00:00:53.667
+Vega Blanca.
+
+15
+00:00:53.667 --> 00:00:57.863
+Tiene un registro de dieciocho
+pedidos con incidencias de formato en
+
+16
+00:00:57.863 --> 00:00:58.912
+LibreOffice Calc.
+
+17
+00:00:58.912 --> 00:01:03.244
+Estandarizamos la tabla, diseñamos
+fórmulas condicionales de control y
+
+18
+00:01:03.244 --> 00:01:05.658
+comprobamos en la hoja local cada suma,
+
+19
+00:01:05.658 --> 00:01:10.113
+promedio y recuento para garantizar
+que las cifras del informe ejecutivo
+
+20
+00:01:10.113 --> 00:01:11.413
+coinciden al céntimo.
+
+21
+00:01:11.864 --> 00:01:14.121
+Recuerda la regla de oro de esta unidad:
+
+22
+00:01:14.121 --> 00:01:18.410
+un dato calculado por un modelo de
+lenguaje no es válido hasta que tu propia
+
+23
+00:01:18.410 --> 00:01:19.990
+hoja de cálculo lo confirma.
+
+24
+00:01:20.441 --> 00:01:25.289
+Completa las prácticas de la Unidad 6
+en tu cuaderno y supera el cuestionario
+
+25
+00:01:25.289 --> 00:01:26.989
+para entrar en la Unidad 7.

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 320" width="760" height="320">
+  <rect width="760" height="320" rx="12" fill="#faf8f5" stroke="#e4d9cd" stroke-width="1.5"/>
+  <rect x="20" y="16" width="112" height="24" rx="12" fill="#963f2c"/>
+  <text x="76" y="32" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">/layers</text>
+  <text x="144" y="33" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#252b30">U02 · Cuatro capas de contexto y memoria en ChatGPT</text>
+  <rect x="28" y="56" width="704" height="50" rx="10" fill="#f7eee9" stroke="#793121" stroke-width="1.8"/>
+  <rect x="28" y="56" width="174" height="50" rx="10" fill="#793121"/>
+  <text x="115" y="86" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">Capa 1 · Perfil</text>
+  <text x="218" y="78" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#252b30">Instrucciones personalizadas estables y sobrias</text>
+  <text x="218" y="96" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" fill="#53605f">Idioma español de España, claridad y aviso de datos ausentes</text>
+  <path d="M115,106 L115,118" stroke="#53605f" stroke-width="2"/>
+  <rect x="28" y="118" width="704" height="50" rx="10" fill="#fbf3ee" stroke="#963f2c" stroke-width="1.8"/>
+  <rect x="28" y="118" width="174" height="50" rx="10" fill="#963f2c"/>
+  <text x="115" y="148" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">Capa 2 · Memoria</text>
+  <text x="218" y="140" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#252b30">Preferencias transversales auditadas cada mes</text>
+  <text x="218" y="158" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" fill="#53605f">Conservar formatos útiles y purgar restos de encargos viejos</text>
+  <path d="M115,168 L115,180" stroke="#53605f" stroke-width="2"/>
+  <rect x="28" y="180" width="704" height="50" rx="10" fill="#edf5f6" stroke="#285e65" stroke-width="1.8"/>
+  <rect x="28" y="180" width="174" height="50" rx="10" fill="#285e65"/>
+  <text x="115" y="210" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">Capa 3 · Hilo</text>
+  <text x="218" y="202" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#252b30">Ventana de contexto del chat activo sin ruido</text>
+  <text x="218" y="220" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" fill="#53605f">Usar resumen de traspaso y bifurcación al alargarse el hilo</text>
+  <path d="M115,230 L115,242" stroke="#53605f" stroke-width="2"/>
+  <rect x="28" y="242" width="704" height="50" rx="10" fill="#e8f3ec" stroke="#2d6a4f" stroke-width="1.8"/>
+  <rect x="28" y="242" width="174" height="50" rx="10" fill="#2d6a4f"/>
+  <text x="115" y="272" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">Capa 4 · Turno</text>
+  <text x="218" y="264" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#252b30">Encargo ROCFL y ficha local de contexto concreta</text>
+  <text x="218" y="282" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" fill="#53605f">Rol, objetivo, datos sintéticos, formato exacto y límites</text>
+</svg>

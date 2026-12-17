@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 320" width="760" height="320">
+  <rect width="760" height="320" rx="12" fill="#faf8f5" stroke="#e4d9cd" stroke-width="1.5"/>
+  <rect x="20" y="16" width="112" height="24" rx="12" fill="#963f2c"/>
+  <text x="76" y="32" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">/cycle</text>
+  <text x="144" y="33" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#252b30">U03 · Ciclo iterativo de redacción y modo Lienzo</text>
+  <defs><marker id="carr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,1 L9,5 L0,9 z" fill="#963f2c"/></marker></defs>
+  <circle cx="380" cy="182" r="92" fill="none" stroke="#d9cbbd" stroke-width="3" stroke-dasharray="6,5"/>
+  <circle cx="380" cy="182" r="56" fill="#285e65"/>
+  <text x="380" y="178" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">Lienzo</text>
+  <text x="380" y="196" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" fill="#e6f4f5" text-anchor="middle">Edición viva</text>
+  <rect x="44" y="68" width="220" height="66" rx="12" fill="#f7eee9" stroke="#793121" stroke-width="2"/>
+  <text x="154" y="96" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#793121" text-anchor="middle">1. Planificar índice</text>
+  <text x="154" y="116" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.2" fill="#252b30" text-anchor="middle">Audiencia, objetivo y bloques</text>
+  <rect x="496" y="68" width="220" height="66" rx="12" fill="#fbf3ee" stroke="#963f2c" stroke-width="2"/>
+  <text x="606" y="96" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#963f2c" text-anchor="middle">2. Editar en Lienzo</text>
+  <text x="606" y="116" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.2" fill="#252b30" text-anchor="middle">Retoques por párrafo y versión</text>
+  <rect x="496" y="224" width="220" height="66" rx="12" fill="#edf5f6" stroke="#285e65" stroke-width="2"/>
+  <text x="606" y="252" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#285e65" text-anchor="middle">3. Iterar tono</text>
+  <text x="606" y="272" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.2" fill="#252b30" text-anchor="middle">Español claro y concreto</text>
+  <rect x="44" y="224" width="220" height="66" rx="12" fill="#e8f3ec" stroke="#2d6a4f" stroke-width="2"/>
+  <text x="154" y="252" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#2d6a4f" text-anchor="middle">4. Revisión humana</text>
+  <text x="154" y="272" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.2" fill="#252b30" text-anchor="middle">Cero muletillas y hechos OK</text>
+  <line x1="264" y1="100" x2="490" y2="100" stroke="#963f2c" stroke-width="2.2" marker-end="url(#carr)"/>
+  <line x1="606" y1="134" x2="606" y2="218" stroke="#963f2c" stroke-width="2.2" marker-end="url(#carr)"/>
+  <line x1="496" y1="257" x2="270" y2="257" stroke="#963f2c" stroke-width="2.2" marker-end="url(#carr)"/>
+  <line x1="154" y1="224" x2="154" y2="140" stroke="#963f2c" stroke-width="2.2" marker-end="url(#carr)"/>
+</svg>

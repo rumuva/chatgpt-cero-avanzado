@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 320" width="760" height="320">
+  <rect width="760" height="320" rx="12" fill="#faf8f5" stroke="#e4d9cd" stroke-width="1.5"/>
+  <rect x="20" y="16" width="112" height="24" rx="12" fill="#963f2c"/>
+  <text x="76" y="32" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">/canvas</text>
+  <text x="144" y="33" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#252b30">U10 · Lienzo del kit integrador de 3 herramientas</text>
+  <rect x="26" y="56" width="346" height="90" rx="10" fill="#f7eee9" stroke="#793121" stroke-width="1.8"/>
+  <text x="42" y="82" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#793121">1. Proyecto temático</text>
+  <text x="42" y="106" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" fill="#252b30">Carpeta ordenada con 3 prompts ROCFL</text>
+  <text x="42" y="126" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#53605f">Análisis en 2 pasadas de archivos sintéticos</text>
+  <rect x="388" y="56" width="346" height="90" rx="10" fill="#edf5f6" stroke="#285e65" stroke-width="1.8"/>
+  <text x="404" y="82" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#285e65">2. GPT personalizado</text>
+  <text x="404" y="106" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" fill="#252b30">Misión única en 5 bloques sin código</text>
+  <text x="404" y="126" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#53605f">Base curada y 5 pruebas de resistencia</text>
+  <rect x="26" y="158" width="346" height="90" rx="10" fill="#fbf3ee" stroke="#963f2c" stroke-width="1.8"/>
+  <text x="42" y="184" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#963f2c">3. Flujo de datos local</text>
+  <text x="42" y="208" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" fill="#252b30">Tabla limpia y fórmulas con filas testigo</text>
+  <text x="42" y="228" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#53605f">Edición final en Lienzo y gráficos honestos</text>
+  <rect x="388" y="158" width="346" height="90" rx="10" fill="#e8f3ec" stroke="#2d6a4f" stroke-width="1.8"/>
+  <text x="404" y="184" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#2d6a4f">4. Traspaso y gobierno</text>
+  <text x="404" y="208" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" fill="#252b30">Guía operativa de 1 página para equipo</text>
+  <text x="404" y="228" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#53605f">Semáforo RGPD y revisión trimestral</text>
+  <rect x="26" y="260" width="708" height="44" rx="10" fill="#252b30"/>
+  <text x="380" y="287" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">Auditoría en 4 frentes: Veracidad · Cálculo local · Privacidad RGPD · Accesibilidad</text>
+</svg>
