@@ -10,9 +10,9 @@
    */
   const VIDEOS = {
     INTRO: {
-      url: 'assets/video/00-bienvenida.mp4?v=el1',
+      url: 'assets/video/00-bienvenida.mp4?v=avatar1',
       subtitulos: 'assets/video/00-bienvenida.vtt?v=el1',
-      poster: 'assets/video/00-bienvenida-poster.jpg',
+      poster: 'assets/video/00-bienvenida-poster.jpg?v=avatar1',
       titulo: 'Bienvenida al curso: domina ChatGPT paso a paso y con rigor',
       duracion: '1 min 15 s',
       resumen: 'Recorrido completo por el itinerario de 50 horas (privacidad, contexto, Lienzo, búsqueda verificada, PDFs, datos, Proyectos, GPTs y RGPD) y cómo trabajar cada unidad.',
@@ -38,9 +38,9 @@
       ]
     },
     U02: {
-      url: 'assets/video/u02.mp4?v=el1',
+      url: 'assets/video/u02.mp4?v=avatar1',
       subtitulos: 'assets/video/u02.vtt?v=el1',
-      poster: 'assets/video/u02-poster.jpg',
+      poster: 'assets/video/u02-poster.jpg?v=avatar1',
       titulo: 'Ventana de contexto, instrucciones personalizadas y memoria controlada',
       duracion: '1 min 34 s',
       resumen: 'Con Javier en Suministros Olivo Sur (ficticio), rescatamos un hilo saturado mediante ficha de traspaso y ajustamos instrucciones personalizadas.',
@@ -52,9 +52,9 @@
       ]
     },
     U03: {
-      url: 'assets/video/u03.mp4?v=el1',
+      url: 'assets/video/u03.mp4?v=avatar1',
       subtitulos: 'assets/video/u03.vtt?v=el1',
-      poster: 'assets/video/u03-poster.jpg',
+      poster: 'assets/video/u03-poster.jpg?v=avatar1',
       titulo: 'Redacción avanzada, edición por iteraciones y modo Lienzo (Canvas)',
       duracion: '1 min 38 s',
       resumen: 'Con Sofía en Muebles Sierra Alta (ficticio), redactamos y pulimos en modo Lienzo un correo empático sobre la incidencia PED-418.',
@@ -66,9 +66,9 @@
       ]
     },
     U04: {
-      url: 'assets/video/u04.mp4?v=el1',
+      url: 'assets/video/u04.mp4?v=avatar1',
       subtitulos: 'assets/video/u04.vtt?v=el1',
-      poster: 'assets/video/u04-poster.jpg',
+      poster: 'assets/video/u04-poster.jpg?v=avatar1',
       titulo: 'Búsqueda web verificada, contraste de fuentes y control de alucinaciones',
       duracion: '1 min 33 s',
       resumen: 'Con Marcos en Vivero Sierra Norte (ficticio), verificamos requisitos normativos acotando fuentes oficiales y descartando enlaces dudosos.',
@@ -80,9 +80,9 @@
       ]
     },
     U05: {
-      url: 'assets/video/u05.mp4?v=el1',
+      url: 'assets/video/u05.mp4?v=avatar1',
       subtitulos: 'assets/video/u05.vtt?v=el1',
-      poster: 'assets/video/u05-poster.jpg',
+      poster: 'assets/video/u05-poster.jpg?v=avatar1',
       titulo: 'Trabajo con archivos adjuntos: PDFs extensos, documentos y síntesis estructurada',
       duracion: '1 min 33 s',
       resumen: 'Con Elena en Consultora Gredos (ficticia), analizamos el pliego sintético de 34 páginas bases_taller_digital_v2.pdf en dos pasadas verificadas.',
@@ -94,9 +94,9 @@
       ]
     },
     U06: {
-      url: 'assets/video/u06.mp4?v=el1',
+      url: 'assets/video/u06.mp4?v=avatar1',
       subtitulos: 'assets/video/u06.vtt?v=el1',
-      poster: 'assets/video/u06-poster.jpg',
+      poster: 'assets/video/u06-poster.jpg?v=avatar1',
       titulo: 'Análisis de datos y hojas de cálculo con apoyo de ChatGPT y verificación local',
       duracion: '1 min 28 s',
       resumen: 'Con David en Distribuciones Vega Blanca (ficticia), depuramos un CSV con 18 líneas, generamos fórmulas de Calc y auditamos totales.',
@@ -108,9 +108,9 @@
       ]
     },
     U07: {
-      url: 'assets/video/u07.mp4?v=el1',
+      url: 'assets/video/u07.mp4?v=avatar1',
       subtitulos: 'assets/video/u07.vtt?v=el1',
-      poster: 'assets/video/u07-poster.jpg',
+      poster: 'assets/video/u07-poster.jpg?v=avatar1',
       titulo: 'Multimodalidad práctica: comprensión de imágenes, bocetos visuales y modo voz',
       duracion: '1 min 33 s',
       resumen: 'Con Carmen en Centro Cívico Alameda (ficticio), convertimos una pizarra de aula en un esquema accionable sin exponer datos de asistentes.',
@@ -122,9 +122,9 @@
       ]
     },
     U08: {
-      url: 'assets/video/u08.mp4?v=el1',
+      url: 'assets/video/u08.mp4?v=avatar1',
       subtitulos: 'assets/video/u08.vtt?v=el1',
-      poster: 'assets/video/u08-poster.jpg',
+      poster: 'assets/video/u08-poster.jpg?v=avatar1',
       titulo: 'Proyectos ordenados, bibliotecas de instrucciones y GPTs personalizados sin código',
       duracion: '1 min 30 s',
       resumen: 'Con Beatriz en Centro Cultural Olmedo (ficticio), convertimos fichas dispersas de talleres en un Proyecto ordenado y un GPT unificado.',
@@ -136,9 +136,9 @@
       ]
     },
     U09: {
-      url: 'assets/video/u09.mp4?v=el1',
+      url: 'assets/video/u09.mp4?v=avatar1',
       subtitulos: 'assets/video/u09.vtt?v=el1',
-      poster: 'assets/video/u09-poster.jpg',
+      poster: 'assets/video/u09-poster.jpg?v=avatar1',
       titulo: 'Seguridad, privacidad corporativa, cumplimiento RGPD y límites éticos en ChatGPT',
       duracion: '1 min 37 s',
       resumen: 'En Orientación Sur S.L. (ficticia), implantamos un protocolo ante currículums reales y creamos una plantilla segura anonimizada.',
@@ -150,9 +150,9 @@
       ]
     },
     U10: {
-      url: 'assets/video/u10.mp4?v=el1',
+      url: 'assets/video/u10.mp4?v=avatar1',
       subtitulos: 'assets/video/u10.vtt?v=el1',
-      poster: 'assets/video/u10-poster.jpg',
+      poster: 'assets/video/u10-poster.jpg?v=avatar1',
       titulo: 'Proyecto integrador avanzado con ChatGPT (kit de 3 herramientas) y evaluación final',
       duracion: '1 min 37 s',
       resumen: 'Con Sergio en la Escuela Local de Oficios Ribera (ficticia), construimos y auditamos el kit completo para convocatorias desde cero.',
