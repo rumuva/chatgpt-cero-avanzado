@@ -24,9 +24,9 @@
       ]
     },
     U01: {
-      url: 'assets/video/u01.mp4?v=el1',
+      url: 'assets/video/u01.mp4?v=avatar1',
       subtitulos: 'assets/video/u01.vtt?v=el1',
-      poster: 'assets/video/u01-poster.jpg',
+      poster: 'assets/video/u01-poster.jpg?v=avatar1',
       titulo: 'Entorno, versiones, privacidad y primeros usos sólidos de ChatGPT',
       duracion: '1 min 52 s',
       resumen: 'Con Laura en el Centro Formativo Alborán (ficticio), configuramos el chat temporal, redactamos el aviso del taller y verificamos cada dato.',
