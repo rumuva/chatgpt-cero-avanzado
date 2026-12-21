@@ -24,14 +24,14 @@
       ]
     },
     U01: {
-      url: 'assets/video/u01.mp4?v=ed2026',
+      url: 'assets/video/u01.mp4?v=ed2026b',
       subtitulos: 'assets/video/u01.vtt?v=el1',
-      poster: 'assets/video/u01-poster.jpg?v=ed2026',
-      titulo: 'Entorno, versiones, privacidad y primeros usos sólidos de ChatGPT',
+      poster: 'assets/video/u01-poster.jpg?v=ed2026b',
+      titulo: 'Instalación, manejo de la interfaz, privacidad y primeros usos sólidos de ChatGPT',
       duracion: '1 min 52 s',
       resumen: 'Con Laura en el Centro Formativo Alborán (ficticio), configuramos el chat temporal, redactamos el aviso del taller y verificamos cada dato.',
       capitulos: [
-        '00:00 · Arranque e interfaz',
+        '00:00 · Instalación y manejo base',
         '00:25 · Planes, privacidad y Chat temporal',
         '00:55 · Caso Centro Alborán',
         '01:29 · Cierre y práctica'
